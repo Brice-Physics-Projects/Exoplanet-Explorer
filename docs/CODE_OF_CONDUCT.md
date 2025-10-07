@@ -52,3 +52,4 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 ---
 
 Let’s build a backend worthy of the stars — and a community that reflects them. ✨
+— The Exoplanet Explorer Core Team

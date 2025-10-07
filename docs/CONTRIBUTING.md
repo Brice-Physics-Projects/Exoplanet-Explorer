@@ -13,12 +13,14 @@ First off, thank you for checking out this project and considering a contributio
 ## 🧑‍💻 How to Contribute
 
 ### 1. Fork and Clone
+
 ```bash
 git clone https://github.com/YOUR-USERNAME/exoplanet-explorer-backend.git
 cd exoplanet-explorer-backend
 ```
 
 ### 2. Create a Virtual Environment
+
 ```bash
 # Using uv (recommended)
 uv venv
@@ -28,6 +30,7 @@ uv pip install -r requirements.txt
 Or with Conda or Poetry if preferred.
 
 ### 3. Create a Branch
+
 ```bash
 git checkout -b feature/your-new-feature
 ```
